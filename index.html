@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Valentine for Dev Babu 💖</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Cute Luxury Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="floating-hearts">
+  <span></span><span></span><span></span><span></span><span></span>
+</div>
+
+  <!-- 🌸 Background Stickers -->
+  <img src="assets/kiss.png" class="kiss-bg" alt="kisses">
+
+  <!-- ================= SCREEN 1 ================= -->
+  <section class="screen active" id="screen1">
+    <h1 class="title">Tap the Heart</h1>
+
+    <div class="heart-wrapper" id="heartWrapper">
+  <img src="assets/heart.png" id="heart" class="heart">
+</div>
+
+
+    <p class="soft-text">Just for you 💗</p>
+  </section>
+
+  <!-- ================= SCREEN 2 ================= -->
+  <section class="screen" id="screen2">
+    <div class="note">
+     <h2 class="classy-heading">Hi Dev Babu 💖</h2>
+      <button class="btn" id="btnToQuestion">Click Here</button>
+    </div>
+  </section>
+
+  <!-- ================= SCREEN 3 ================= -->
+  <section class="screen" id="screen3">
+    <h2 class="valentine-question">Will you be my Valentine? 💘</h2>
+
+
+    <div class="buttons">
+      <button class="btn yes" id="yesBtn">Yes</button>
+      <button class="btn no" id="noBtn">No</button>
+    </div>
+
+    <p id="tryAgain"></p>
+  </section>
+
+  <!-- ================= SCREEN 4 ================= -->
+  <section class="screen" id="screen4">
+    <h2 class="title">A Special Song For You 🎶</h2>
+
+    <a class="btn spotify"
+       href="https://open.spotify.com/search/Tu%20Hai%20Ke%20Nahi%20Roy"
+       target="_blank">
+      Play on Spotify
+    </a>
+
+    <button class="btn" id="toGifts">Continue to Gifts 🎁</button>
+  </section>
+
+  <!-- ================= SCREEN 5 ================= -->
+  <section class="screen" id="screen5">
+    <h2 class="title">Open Your Gifts 💝</h2>
+
+    <div class="gift-grid">
+
+      <div class="gift" onclick="openGift(1)">
+        <img src="assets/envelope.png">
+        <p>KitKat Break 🍫</p>
+      </div>
+
+      <div class="gift" onclick="openGift(2)">
+        <img src="assets/envelope.png">
+        <p>Teddy Hug 🧸</p>
+      </div>
+
+      <div class="gift" onclick="openGift(3)">
+        <img src="assets/envelope.png">
+        <p>Memories 📸</p>
+      </div>
+
+      <div class="gift" onclick="openGift(4)">
+        <img src="assets/envelope.png">
+        <p>Love Letter ✉️</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= MODAL ================= -->
+  <div id="modal" class="modal">
+    <div class="modal-box">
+
+      <span id="closeModal">&times;</span>
+
+      <div id="giftContent"></div>
+
+    </div>
+  </div>
+
+  <!-- ================= SCREEN 6 Finale ================= -->
+  <section class="screen" id="screen6">
+    <div class="final-bg" style="background-image:url('images/final.jpg');"></div>
+
+    <h1 class="final-title">Happy Valentine’s Day Dev Babu 💖</h1>
+
+    <div class="love-wall" id="loveWall"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
